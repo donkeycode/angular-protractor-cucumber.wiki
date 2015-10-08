@@ -16,7 +16,7 @@
 
 ## Data manipulation
 
-TODO 
+- **Given /^I use "([^"]*)" mocked database$/** : Let you load a specific mocked database 
 
 ## Form manipulation
 
