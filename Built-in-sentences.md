@@ -20,10 +20,16 @@
 
 ## Form manipulation
 
-TODO
+- **Then /^I see "([^"]*)" select box filled with value "([^"]*)"$/** : check select box using `getElementByNgModel` and check `option[selected=selected]` value
+- **Then /^I click on the select box "([^"]*)" to select "([^"]*)"$/** : find select box using `getSelectBoxByNgModel` and select value in option text
+- **When /^I fill "([^"]*)" field with "([^"]*)"$/** : Fill field founded with `getFieldByName` 
+- **Then /^I see "([^"]*)" error for "([^"]*)" field$/** 
+- **Then /^I see "([^"]*)" select box values match format "([^"]*)"$/**
 
 ## Table manipulation
 
-TODO
+- **Then /^I can see "([^"]*)" for the first "([^"]*)" data$/** : find table using `getTableByRepeater`
+- **Then /^I see "([^"]*)" in the column "([^"]*)" of the row "([^"]*)" of the table "([^"]*)"$/**
+- **When /^I click on the action "([^"]*)" of the row "([^"]*)" of the table "([^"]*)"$/**
 
 
