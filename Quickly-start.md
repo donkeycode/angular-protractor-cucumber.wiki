@@ -1,5 +1,3 @@
-# Quick start
-
 Install this lib in your angular app
 
 ````
