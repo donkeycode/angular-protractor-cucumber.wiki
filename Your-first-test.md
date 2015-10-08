@@ -48,8 +48,3 @@ module.exports = function Login() {
     };
 }();
 ````
-
-See more about page options
-See more about built-in sentences
-
-
