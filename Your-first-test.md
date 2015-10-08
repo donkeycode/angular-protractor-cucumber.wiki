@@ -1,5 +1,3 @@
-# Your first test
-
 Write your tests in `test/e2e/**/` folders
 
 Eg `sample.feature`
