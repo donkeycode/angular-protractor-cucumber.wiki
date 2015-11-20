@@ -1,11 +1,11 @@
 Install this lib in your angular app
 
 ````
-npm install --save angular-protractor-cucumber
-npm install --save protractor
-npm install --save protractor-cucumber
-npm install --save protractor-cucumber-junit (optional)
-npm install --save selenium-server-standalone-jar (optional)
+npm install --save-dev angular-protractor-cucumber
+npm install --save-dev protractor
+npm install --save-dev protractor-cucumber
+npm install --save-dev protractor-cucumber-junit
+npm install --save-dev selenium-server-standalone-jar
 ````
 
 Create your protractor.conf.js like this one :
