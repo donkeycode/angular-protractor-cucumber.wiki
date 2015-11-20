@@ -6,6 +6,7 @@ npm install --save-dev protractor
 npm install --save-dev protractor-cucumber
 npm install --save-dev protractor-cucumber-junit
 npm install --save-dev selenium-server-standalone-jar
+npm install --save-dev cucumber
 ````
 
 Create your protractor.conf.js like this one :
