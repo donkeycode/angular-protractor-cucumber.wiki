@@ -46,3 +46,6 @@ module.exports = function Login() {
     };
 }();
 ````
+
+To run your test in dev mode:
+./node_modules/protractor/bin/protractor protractor.conf.js --cucumberOpts.env=dev --cucumberOpts.angularMode=html5mode
