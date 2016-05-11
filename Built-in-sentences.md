@@ -6,8 +6,9 @@
 - **Then /^I should see the button "([^"]*)"$/** : check if button found by name using `getButtonByName` is visible
 - **Then /^I should not see the button "([^"]*)"$/** : check if button found by name using `getButtonByName` is not visible
 - **When /^I click on the tab "([^"]*)"$/** : click on visible button found by name using `getTabByName` method
-- **Then /^I should be redirected on "([^"]*)"$/** : check if i was redirected on the good page
+- **Then /^I should be redirected on "([^"]*)"$/** : check if I was redirected on the good page
 - **Then /^I can see "([^"]*)" at line "([^"]*)"$/** : Find field using `getFieldByName` with inside `.like-input span` having text set in first arg
+- **Then /^I can see "([^"]*)" in element "([^"]*)"$/** : check if element defined by name using `getElementByName` has text set in the first argument
 - **Then /^I can see "([^"]*)" for data "([^"]*)"$/** : check value of an ng-bind found by `getBindingByName`
 - **Then /^I can see text "([^"]*)" at frame "([^"]*)"$/** : check if some text is visible in section found using `getContainerByName`
 
