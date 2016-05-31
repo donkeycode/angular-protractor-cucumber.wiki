@@ -6,6 +6,11 @@ Here is a page sample
 module.exports = function Sample() {
     return {
         url: "group/:id",
+        getFieldByName: function (name) {
+            return {
+                "exercices": "select[ng-model=\"user\"]"
+            }[name];
+        },
         getElementByNgModel: function (ngModel) {
             return {
                 "exercices": "select[ng-model=\"user\"]"
