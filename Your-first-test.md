@@ -51,3 +51,9 @@ To run your test in dev mode:
 ````
 ./node_modules/protractor/bin/protractor protractor.conf.js --cucumberOpts.env=dev --cucumberOpts.angularMode=html5mode
 ````
+
+Or
+
+````
+./node_modules/angular-protractor-cucumber/node_modules/protractor/bin/protractor --cucumberOpts.env=dev --cucumberOpts.angularMode=html5mode
+````
