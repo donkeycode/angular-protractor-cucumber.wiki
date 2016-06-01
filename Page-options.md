@@ -11,6 +11,11 @@ module.exports = function Sample() {
                 "exercices": "select[ng-model=\"user\"]"
             }[name];
         },
+        getSelectBoxByNgModel: function (ngModel) {
+            return {
+                "exercices": "select[ng-model=\"user\"]"
+            }[ngModel];
+        },
         getElementByNgModel: function (ngModel) {
             return {
                 "exercices": "select[ng-model=\"user\"]"
