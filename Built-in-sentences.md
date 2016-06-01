@@ -4,6 +4,8 @@
 - **Given /^I am on the "([^"]*)" of ([a-z0-9]+) "([^"]*)"$/** : Change the page using models to complete url
 - **When /^I click on the button "([^"]*)"$/** : click on visible button found by name using `getButtonByName` method
 - **Then /^I should see the button "([^"]*)"$/** : check if button found by name using `getButtonByName` is visible
+- **Then /^I should see the button "([^"]*) enabled"$/** : check if button found by name using `getButtonByName` is visible and enabled
+- **Then /^I should see the button "([^"]*) disabled"$/** : check if button found by name using `getButtonByName` is visible and disabled
 - **Then /^I should not see the button "([^"]*)"$/** : check if button found by name using `getButtonByName` is not visible
 - **When /^I click on the tab "([^"]*)"$/** : click on visible button found by name using `getTabByName` method
 - **Then /^I should be redirected on "([^"]*)"$/** : check if I was redirected on the good page
