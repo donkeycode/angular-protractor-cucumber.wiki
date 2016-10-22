@@ -1,6 +1,7 @@
 ## Page manipulation
 
 - **Given /^I am on the "([^"]*)"$/** : Let you change the url and page context
+- **Given /^I try visit the page "([^"]*)"$/** : visit the page without check isOnPage 
 - **Given /^I am on the "([^"]*)" of ([a-z0-9]+) "([^"]*)"$/** : Change the page using models to complete url
 - **When /^I click on the button "([^"]*)"$/** : click on visible button found by name using `getButtonByName` method
 - **Then /^I should see the button "([^"]*)"$/** : check if button found by name using `getButtonByName` is visible
