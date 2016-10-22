@@ -14,6 +14,7 @@
 - **Then /^I can see "([^"]*)" in element "([^"]*)"$/** : check if element defined by name using `getElementByName` has text set in the first argument
 - **Then /^I can see "([^"]*)" for data "([^"]*)"$/** : check value of an ng-bind found by `getBindingByName`
 - **Then /^I can see text "([^"]*)" at frame "([^"]*)"$/** : check if some text is visible in section found using `getContainerByName`
+- **Then /^I wait ([^"]*) seconds$/** : make a sleep
 
 ## Modals manipulation
 
